@@ -15,4 +15,4 @@ the name of the creativetab to set the item to.
 
 `jsAPI.setItemCreativeTab("minecraft:apple","NewTab");`
 
-The names of the default CreativeTabs ar listen under [Minecraft default CreativeTabs](https://github.com/florianGapp/ItemTweaks/wiki/Minecraft-default-CreativeTabs)
+The names of the default CreativeTabs ar listen under [Minecraft default CreativeTabs](https://github.com/MineDan14/ItemTweaks/wiki/Minecraft-default-CreativeTabs)
