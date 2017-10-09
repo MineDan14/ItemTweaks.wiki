@@ -1,0 +1,9 @@
+* combat
+* transportation
+* tools
+* buildingBlocks
+* food
+* brewing
+* redstone
+* misc
+* decorations
