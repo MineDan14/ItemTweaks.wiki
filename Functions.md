@@ -1,17 +1,17 @@
 **jsAPI.newCreativeTab(tabName,tabItem);**
   * **tabName**<br>
-    The name of the new CreativeTab
+    the name of the new CreativeTab
 
   * **tabItem**<br>
-    The minecraft ID of the Item which represents the new Tab
+    the minecraft ID of the Item which represents the new Tab
 
 `jsAPI.newCreativeTab("NewTab","minecraft:apple");`
 
 **jsAPI.setItemCreativeTab(Item,CreativeTab);**
   * **Item**<br>
-the minecraft id of te item to edit.
+the minecraft id of te item to edit
   * **CreativeTab**<br>
-the name of the creativetab to set the item to. 
+the name of the creativetab to set the item to
 
 `jsAPI.setItemCreativeTab("minecraft:apple","NewTab");`
 
